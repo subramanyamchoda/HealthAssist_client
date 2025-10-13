@@ -14,7 +14,6 @@ const Header = ({user,setUser}) => {
         <nav className="md:ml-auto flex flex-wrap items-center text-xl justify-center text-black">
   <Link to="/" className="mr-5 hover:text-gray-900">Home</Link>
   <Link to="/about" className="mr-5 hover:text-gray-900">About</Link>
-  <Link to="/contact" className="mr-5 hover:text-gray-900">Contact</Link>
 
   {user ? (
     <>
@@ -45,5 +44,6 @@ const Header = ({user,setUser}) => {
     </>
   )
 }
+
 
 export default Header
